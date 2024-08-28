@@ -10,6 +10,9 @@ The nmap command I use is ``` nmap -sC -sV -vv -oN {OUTPUT_FILE_NAME} {IP_ADDRES
 
 If you are not getting any ports open on a host, you can also add the ```-Pn``` flag.
 
+### De4js 
+
+De4js is a tool that can deobfuscate minified JS code.
 
 ### SQL Injection
 
