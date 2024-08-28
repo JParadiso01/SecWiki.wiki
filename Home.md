@@ -2,6 +2,13 @@
 
 This is a repository for holding my knowledge of penetration testing and other resources to use and look back to.
 
+### Nmap
+
+Nmap is used to scan a host or network for open ports. You can see what version a service is running on and other information.
+
+The nmap command I use is ``` nmap -sC -sV -vv -oN {OUTPUT_FILE_NAME} {IP_ADDRESS} ```
+
+
 ### SQL Injection
 
 SQL Injection is a way to inject your own SQL commands into a database. Try it in only forms, or anywhere you can provide input. 
