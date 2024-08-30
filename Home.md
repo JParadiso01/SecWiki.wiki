@@ -29,3 +29,10 @@ gobuster is a tool used for enumerating URL paths. Good for reconnaissance.
 
 ``` gobuster dir -w {WORDLIST} -u "URL" ```
 
+### wfuzz
+
+Wfuzz is a web fuzzer for URLs. It is useful in domain enumeration and bruteforce attacks. The words will populate "FUZZ" in the URL
+
+``` wfuzz -c -w {WORDLIST} --hc {RESPONSE CODE TO IGNORE} {URL} ```
+
+
