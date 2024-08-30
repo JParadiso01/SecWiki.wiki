@@ -22,3 +22,7 @@ You write the code you want to inject first, end the quote, and then comment the
 An example is ``` admin'# ```.
 
 You can also look up different SQL injection commands for the specific scenario you need. 
+
+### gobuster
+
+gobuster is a tool used for enumerating URL paths. Good for reconnaissance.
