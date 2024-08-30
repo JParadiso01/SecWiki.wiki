@@ -26,3 +26,6 @@ You can also look up different SQL injection commands for the specific scenario 
 ### gobuster
 
 gobuster is a tool used for enumerating URL paths. Good for reconnaissance.
+
+``` gobuster dir -w {WORDLIST} -u "URL" ```
+
