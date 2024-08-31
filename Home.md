@@ -39,3 +39,15 @@ Wfuzz is a web fuzzer for URLs. It is useful in domain enumeration and bruteforc
 ### Su
 
 Su is a command used to change the privileges of a user to a different one. This command requires the password of the user you are changing to, not the user you are currently on.
+
+### Terminal
+
+These are the commands used to upgrade reverse shells
+
+``` python3 -c 'import pty;pty.spawn("/bin/bash")' ```
+
+``` ctrl-Z ```
+
+``` stty raw -echo;fg ```
+
+``` export TERM=xterm ```
