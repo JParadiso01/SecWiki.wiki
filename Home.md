@@ -36,3 +36,6 @@ Wfuzz is a web fuzzer for URLs. It is useful in domain enumeration and bruteforc
 ``` wfuzz -c -w {WORDLIST} --hc {RESPONSE CODE TO IGNORE} {URL} ```
 
 
+### Su
+
+Su is a command used to change the privileges of a user to a different one. This command requires the password of the user you are changing to, not the user you are currently on.
